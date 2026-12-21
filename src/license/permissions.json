@@ -1,0 +1,41 @@
+{
+  "project": {
+    "name": "Al Subhani",
+    "code": "alsubhani",
+    "platform": "android_apk",
+    "icon": "leaf",
+    "description": "Clinic manager for hakims: patients, visits, prescriptions, billing and reports (offline, Android).",
+    "current_version": "0.1.0",
+    "min_supported_version": "0.1.0"
+  },
+  "permission_schema": [
+    {
+      "module": "accounts",
+      "label": "Billing & Accounts",
+      "icon": "wallet",
+      "description": "Bills, payments and reports.",
+      "features": [
+        { "key": "accounts.billing", "label": "Billing & Payments", "description": "Bills, partial payments and patient balances", "default": true },
+        { "key": "accounts.reports", "label": "Reports", "description": "Income and outstanding reports", "default": true }
+      ]
+    },
+    {
+      "module": "print",
+      "label": "Printing & Sharing",
+      "icon": "printer",
+      "description": "Prescriptions and receipts.",
+      "features": [
+        { "key": "print.documents", "label": "Print / PDF", "description": "Prescription and bill printing and PDF export", "default": true }
+      ]
+    },
+    {
+      "module": "backup",
+      "label": "Backup",
+      "icon": "cloud",
+      "description": "Backup and restore.",
+      "features": [
+        { "key": "backup.export", "label": "Backup & Restore", "description": "Export and import backup files (password protected)", "default": true }
+      ]
+    }
+  ]
+}
