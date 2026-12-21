@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+*.log
+
+# license keys + Hub registration JSON (contain the PRIVATE key) - never commit
+.license/
+assets/*.png
+android/
+ios/
+assets/fonts/
+package-lock.json
